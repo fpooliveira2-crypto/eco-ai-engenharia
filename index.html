@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ECO AI Engenharia de Custos</title>
-<meta name="description" content="ECO AI Engenharia de Custos: orçamentos de instalações elétricas de média e baixa tensão, Raio-X de escopo, equalização de propostas e estruturação de departamentos de orçamento com o método ECO AI.">
+<meta name="description" content="ECO AI Engenharia de Custos: orçamentos de elétrica e civil, Raio-X de escopo, equalização de propostas e estruturação de departamentos de orçamento com o método ECO AI.">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2264%22%20height%3D%2264%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22lgS%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%2300D4FF%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%232F7BFF%22%2F%3E%3C%2FlinearGradient%3E%3ClinearGradient%20id%3D%22lgP%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%230F2A57%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230A1834%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Cpath%20d%3D%22M32%202.5%2057.5%2017.2v29.6L32%2061.5%206.5%2046.8V17.2Z%22%20fill%3D%22url%28%23lgP%29%22%20stroke%3D%22url%28%23lgS%29%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M19%2046V38M28%2046V31M37%2046V35M46%2046V24%22%20stroke%3D%22%23E8F0FB%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20opacity%3D%22.92%22%2F%3E%3Cpath%20d%3D%22M19%2030%2028%2023%2037%2027%2046%2016%22%20fill%3D%22none%22%20stroke%3D%22%2300D4FF%22%20stroke-width%3D%222.6%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Ccircle%20cx%3D%2219%22%20cy%3D%2230%22%20r%3D%222.8%22%20fill%3D%22%2300D4FF%22%2F%3E%3Ccircle%20cx%3D%2228%22%20cy%3D%2223%22%20r%3D%222.8%22%20fill%3D%22%2300D4FF%22%2F%3E%3Ccircle%20cx%3D%2237%22%20cy%3D%2227%22%20r%3D%222.8%22%20fill%3D%22%2300D4FF%22%2F%3E%3Ccircle%20cx%3D%2246%22%20cy%3D%2216%22%20r%3D%223.4%22%20fill%3D%22%2300D4FF%22%2F%3E%3C%2Fsvg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -68,7 +68,8 @@ header .btn{min-height:42px;padding:0 16px}
 .disc{border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:clamp(40px,6vw,72px);background:rgba(10,18,34,.6)}
 .disc .wrap{display:flex;flex-wrap:wrap;gap:8px 10px;padding-top:18px;padding-bottom:18px;align-items:center}
 .disc span{font-size:14px;color:var(--mut);padding:6px 12px;border:1px solid var(--line);border-radius:999px}
-.disc span:first-child{border:0;padding-left:0;color:var(--ink);font-weight:600}
+.disc span:first-child,.disc span.h{border:0;padding-left:0;color:var(--ink);font-weight:600}
+.disc .brk{flex-basis:100%;height:0}
 @media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
 
 /* problems */
@@ -208,8 +209,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 <section class="hero grid-bg">
   <div class="wrap">
     <div>
-      <h1>Seu orçamento elétrico, <b>auditado</b> antes de virar preço.</h1>
-      <p class="lead">Orçamentos executivos de instalações de média e baixa tensão, auditoria de escopo e organização do seu departamento de orçamentos. Um engenheiro eletricista sênior e inteligência artificial trabalhando juntos, com o método ECO AI.</p>
+      <h1>Seu orçamento de elétrica e civil, <b>auditado</b> antes de virar preço.</h1>
+      <p class="lead">Orçamentos executivos de elétrica e civil, auditoria de escopo e organização do seu departamento de orçamentos. Engenharia sênior e inteligência artificial trabalhando juntas, com o método ECO AI.</p>
       <div class="cta">
         <a class="btn pri" href="#contato">Pedir um Raio-X de escopo <span aria-hidden="true">→</span></a>
         <a class="btn" href="#metodo">Conhecer o método</a>
@@ -258,8 +259,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 
 <section id="problema">
   <div class="wrap">
-    <h2>O que trava um orçamento elétrico</h2>
-    <p class="lead">Quatro problemas custam obras e margem a quem orça instalações elétricas. O método foi feito para atacar cada um deles.</p>
+    <h2>O que trava um orçamento de obra</h2>
+    <p class="lead">Quatro problemas custam obras e margem a quem orça instalações elétricas e obras civis. O método foi feito para atacar cada um deles.</p>
     <div class="probs" id="probs"></div>
   </div>
 </section>
@@ -308,8 +309,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
     <h2>Quem faz e o que você pode cobrar de nós</h2>
     <div class="trust">
       <div class="prof">
-        <h3>Flavio Oliveira, Eng. Eletricista</h3>
-        <p>Engenheiro eletricista sênior, especialista em orçamentos de instalações de média e baixa tensão para indústria, comércio e saúde: análise de memoriais e projetos, composição de custos, LPU e propostas comerciais e técnicas. Criador do método ECO AI.</p>
+        <h3>Flavio Oliveira</h3>
+        <p>Especialista sênior em orçamentos de engenharia, de elétrica e civil, para indústria, comércio e saúde: análise de memoriais e projetos, composição de custos, LPU e propostas comerciais e técnicas. Criador do método ECO AI.</p>
       </div>
       <div>
         <div class="comm" id="comm"></div>
@@ -333,7 +334,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
       <h2>Mande o escopo. Devolvemos os riscos.</h2>
       <p class="lead">Preencha o pedido ao lado e envie por e-mail, ou copie a mensagem e mande pelo canal que preferir.</p>
       <div class="ch">
-        <div><span>Contato</span><span>Flavio Oliveira, Eng. Eletricista</span></div>
+        <div><span>Contato</span><span>Flavio Oliveira</span></div>
         <div><span>E-mail</span><a href="mailto:fpo.oliveira2@gmail.com">fpo.oliveira2@gmail.com</a></div>
         <div><span>Telefone e WhatsApp</span><a href="https://wa.me/5511973698296" target="_blank" rel="noopener">(11) 97369-8296</a></div>
       </div>
@@ -353,7 +354,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
   </div>
 </section>
 </main>
-<footer><div class="wrap"><span>ECO AI Engenharia de Custos · Orçamentos e consultoria em instalações elétricas · Método ECO AI</span><a href="mailto:fpo.oliveira2@gmail.com">fpo.oliveira2@gmail.com</a></div></footer>
+<footer><div class="wrap"><span>ECO AI Engenharia de Custos · Orçamentos e consultoria em elétrica e civil · Método ECO AI</span><a href="mailto:fpo.oliveira2@gmail.com">fpo.oliveira2@gmail.com</a></div></footer>
 
 <script>
 {
@@ -371,8 +372,9 @@ const ic={
 };
 const $=id=>document.getElementById(id);
 
-const disc=['Disciplinas','Média tensão','Subestações e cabines','Transformadores','Eletrocentros','Quadros e CCMs','Alimentadores','Infraestrutura','Iluminação e tomadas','Aterramento e SPDA','Geradores e nobreaks','Bancos de capacitores','Ensaios e comissionamento'];
-$('disc').innerHTML=disc.map(d=>`<span>${d}</span>`).join('');
+const disc=['Elétrica','Média tensão','Subestações e cabines','Transformadores','Eletrocentros','Quadros e CCMs','Alimentadores','Infraestrutura','Iluminação e tomadas','Aterramento e SPDA','Geradores e nobreaks','Bancos de capacitores','Ensaios e comissionamento'];
+const civ=['Civil','Demolições','Alvenarias e fechamentos','Bases e fundações','Valas e caixas','Pisos e revestimentos','Pintura e acabamentos'];
+$('disc').innerHTML=disc.map(d=>`<span>${d}</span>`).join('')+'<i class="brk"></i>'+civ.map((d,i)=>`<span${i?'':' class="h"'}>${d}</span>`).join('');
 
 const probs=[
  ['Prazo','O orçamento leva uma semana ou mais e a concorrência fecha antes. Prazo curto pede método, não pressa.'],
@@ -385,7 +387,7 @@ const who=[['todos','Todos'],['inst','Instaladora'],['proj','Escritório de proj
 const svc=[
  {n:'Orçamento sob demanda',i:'doc',e:'Análise de escopo, levantamento de materiais e serviços, LPU, composição de custos e insumos da proposta comercial.',p:'Instaladoras pequenas e médias sem orçamentista dedicado.',f:'Por projeto',t:['inst','proj']},
  {n:'Raio-X de escopo',i:'scan',e:'Leitura crítica do edital e do memorial: itens omissos, incompatibilidades, riscos de aditivo e lista de RFIs.',p:'Empresas que já orçam e querem reduzir o risco antes de enviar preço.',f:'Por projeto, entrega rápida',t:['inst','proj','cont'],x:1},
- {n:'Equalização de propostas',i:'eq',e:'Quadro comparativo técnico e comercial das propostas recebidas, com os desvios de escopo de cada concorrente.',p:'Hospitais, facilities, construtoras e gerenciadoras que contratam instalações elétricas.',f:'Por concorrência',t:['cont']},
+ {n:'Equalização de propostas',i:'eq',e:'Quadro comparativo técnico e comercial das propostas recebidas, com os desvios de escopo de cada concorrente.',p:'Hospitais, facilities, construtoras e gerenciadoras que contratam instalações elétricas e obras civis.',f:'Por concorrência',t:['cont']},
  {n:'Orçamentista sob assinatura',i:'cal',e:'Capacidade mensal de orçamentos, com prazo de entrega combinado.',p:'Empresas com picos de demanda.',f:'Mensal',t:['inst']},
  {n:'Estruturação do departamento',i:'org',e:'Diagnóstico, procedimento padrão, planilha padrão, base de preços, indicadores, fluxo comercial e implantação do método.',p:'Empresas que querem montar ou reorganizar o setor de orçamentos.',f:'Projeto com acompanhamento',t:['dep']},
  {n:'Capacitação no método',i:'cap',e:'Workshop e trilha de formação para a equipe, com licença de uso das ferramentas do método.',p:'Equipes internas de orçamento.',f:'Por turma ou licença anual',t:['dep','inst']}];
@@ -409,7 +411,7 @@ const steps=[
 $('steps').innerHTML=steps.map(s=>`<li><h3>${s[0]}</h3><p>${s[1]}</p><em>${s[2]}</em></li>`).join('');
 
 const prods=[
- ['ECO AI Elétrica','O núcleo do método: média e baixa tensão, eletrocentro, subestação e retrofit.'],
+ ['ECO AI Elétrica e Civil','O núcleo do método: média e baixa tensão, subestação e retrofit; demolições, alvenarias, bases, valas, pisos e pintura.'],
  ['Raio-X de Escopo','Versão enxuta, só auditoria e RFIs, para decidir rápido se vale orçar e com que riscos.'],
  ['ECO Equaliza','Equalização técnica e comercial de propostas de concorrentes.'],
  ['ECO Departamento','Procedimento padrão, matriz de responsabilidades, indicadores de prazo e conversão.']];
@@ -424,7 +426,7 @@ $('finds').innerHTML=finds.map(f=>`<div class="find"><span class="k${f[1]?' h':'
 
 const comm=[
  ['lock','Sigilo dos documentos','Edital, projetos e preços ficam só com quem trabalha no seu orçamento.'],
- ['sign','Engenheiro responsável','Cada entrega passa pela revisão de um engenheiro eletricista sênior.'],
+ ['sign','Engenheiro responsável','Cada entrega passa pela revisão de um engenheiro sênior.'],
  ['link','Rastreabilidade','Cada quantidade aponta para a prancha, o item do memorial ou a vistoria de onde veio.'],
  ['q','Nada assumido em silêncio','O que os documentos não definem vira RFI ou premissa escrita, nunca um chute.']];
 $('comm').innerHTML=comm.map(c=>`<div>${ic[c[0]]}<h3>${c[1]}</h3><p>${c[2]}</p></div>`).join('');
