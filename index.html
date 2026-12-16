@@ -389,8 +389,8 @@ const svc=[
  {n:'Raio-X de escopo',i:'scan',e:'Leitura crítica do edital e do memorial: itens omissos, incompatibilidades, riscos de aditivo e lista de RFIs.',p:'Empresas que já orçam e querem reduzir o risco antes de enviar preço.',f:'Por projeto, entrega rápida',t:['inst','proj','cont'],x:1},
  {n:'Equalização de propostas',i:'eq',e:'Quadro comparativo técnico e comercial das propostas recebidas, com os desvios de escopo de cada concorrente.',p:'Hospitais, facilities, construtoras e gerenciadoras que contratam instalações elétricas e obras civis.',f:'Por concorrência',t:['cont']},
  {n:'Orçamentista sob assinatura',i:'cal',e:'Capacidade mensal de orçamentos, com prazo de entrega combinado.',p:'Empresas com picos de demanda.',f:'Mensal',t:['inst']},
- {n:'Estruturação do departamento',i:'org',e:'Diagnóstico, procedimento padrão, planilha padrão, base de preços, indicadores, fluxo comercial e implantação do método.',p:'Empresas que querem montar ou reorganizar o setor de orçamentos.',f:'Projeto com acompanhamento',t:['dep']},
- {n:'Capacitação no método',i:'cap',e:'Workshop e trilha de formação para a equipe, com licença de uso das ferramentas do método.',p:'Equipes internas de orçamento.',f:'Por turma ou licença anual',t:['dep','inst']}];
+ {n:'Estruturação do departamento',i:'org',e:'Seis módulos: diagnóstico do departamento, fluxo padrão e procedimento (POP), organograma e matriz de responsabilidades, padronização de planilha, base de preços e LPU, implantação com treinamento e acompanhamento mensal.',p:'Empresas que querem montar ou reorganizar o setor de orçamentos.',f:'Por módulo ou pacote completo, valores sob consulta',t:['dep']},
+ {n:'Licença do método ECO AI',i:'cap',e:'Implantação, treinamento da equipe e licença de uso das ferramentas do método, com contrato de sigilo, atualizações e suporte mensal.',p:'Equipes internas de orçamento que querem usar o método no dia a dia.',f:'Implantação e mensalidade por usuário, valores sob consulta',t:['dep','inst']}];
 $('who').innerHTML=who.map((w,i)=>`<button type="button" id="who-${w[0]}" data-k="${w[0]}" aria-pressed="${i===0}">${w[1]}</button>`).join('');
 $('svc').innerHTML=svc.map(s=>`<article class="card${s.x?' entry':''}" data-t="${s.t.join(' ')}">${s.x?'<span class="tag">Porta de entrada</span>':''}${ic[s.i]}<h3>${s.n}</h3><p>${s.e}</p><dl><dt>Para quem</dt><dd>${s.p}</dd><dt>Formato</dt><dd>${s.f}</dd></dl></article>`).join('');
 $('who').addEventListener('click',e=>{
@@ -441,8 +441,8 @@ $('flow').innerHTML=flow.map((s,i)=>`<div><i>Passo ${i+1}</i><h3>${s[0]}</h3><p>
 const fmt=[
  ['Por projeto','Preço por faixa de complexidade: porte, disciplinas, tipo de projeto, vistoria.'],
  ['Assinatura','Pacote mensal de orçamentos ou de horas, com prazo garantido.'],
- ['Consultoria','Diagnóstico com escopo fechado e implantação por etapas.'],
- ['Capacitação','Por turma ou por usuário ao ano.']];
+ ['Consultoria','Por módulo ou pacote completo, do diagnóstico ao acompanhamento mensal. Valores sob consulta.'],
+ ['Licença de uso','Implantação e mensalidade por usuário, com contrato. Valores sob consulta.']];
 $('fmt').innerHTML=fmt.map(f=>`<div><h3>${f[0]}</h3><p>${f[1]}</p></div>`).join('');
 
 $('f').addEventListener('submit',async e=>{
